@@ -53,7 +53,7 @@
     "npm-run-all": "^4.1.5",
     "oxfmt": "^0.28.0",
     "oxlint": "^1.0.0",
-    "semver": "^7.6.2",
+    "semver": "^7.8.6",
     "tiny-graphql-query-compiler": "workspace:*",
     "tsx": "^4.9.3",
     "typescript": "5.4.5",
